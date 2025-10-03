@@ -1,0 +1,57 @@
+HELP.md
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+/out/
+*.class
+*.jar
+*.war
+*.ear
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+
+### Outras IDE's ###
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Logs
+*.log
+logs/
+
+# Configurações locais
+application-local.properties
+application.yml
+
+# Sistema
+.DS_Store
+Thumbs.db
+
