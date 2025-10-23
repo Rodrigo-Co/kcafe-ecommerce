@@ -1,6 +1,7 @@
 package com.kcafe.kcafe_ecommerce.model;
 import jakarta.persistence.*;
 
+// É A PRÓPRIA ENTIDADE QUE VAI NO BANCO DE DADOS
 
 @Entity
 @Table(name = "produtos_catalogo")
@@ -9,7 +10,8 @@ public class Produto {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     
-    //@Column(nullable = false)
+    @Column(nullable = false)
+    
     private String nome;
     private Double preco;
     private String descricao;

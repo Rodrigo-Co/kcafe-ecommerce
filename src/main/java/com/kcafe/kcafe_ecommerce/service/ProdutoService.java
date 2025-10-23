@@ -7,6 +7,11 @@ import java.util.List;
 
 import org.springframework.stereotype.Service;
 
+// É AQUI QUE FAZ TUDO QUANTO É OPERAÇÃO QUE NÃO TENHA HAVER COM O BANCO, EXEMPLO: CALCULOS NO CARRINHO E ETC
+
+
+
+
 @Service
 public class ProdutoService {
 
